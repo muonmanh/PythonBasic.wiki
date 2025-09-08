@@ -1,13 +1,15 @@
-📝 Ôn tập nhanh – Vòng lặp trong Python
-1. Khái niệm
-Loop: Dùng để lặp lại một khối lệnh nhiều lần.
+# 📝 Ôn tập nhanh – Vòng lặp trong Python
 
-Giúp tự động hóa thay vì viết lệnh lặp đi lặp lại.
+## 1. Khái niệm
+- **Loop**: Dùng để lặp lại một khối lệnh nhiều lần.  
+- Giúp **tự động hóa** thay vì viết lệnh lặp đi lặp lại.  
 
-2. Các loại vòng lặp
-🔹 While loop
-python
-Copy code
+---
+
+## 2. Các loại vòng lặp
+
+### 🔹 While loop
+```python
 while condition:
     # code chạy khi condition True
 Chạy khi điều kiện còn đúng.
@@ -48,3 +50,25 @@ Copy code
 for i in range(1, 4):
     for j in range(1, 4):
         print(i, "*", j, "=", i*j)
+5. Hình minh họa (pseudo-code + flowchart ý tưởng)
+Start → Check condition → Yes → Run code → Quay lại condition
+
+Nếu No → End.
+
+🎯 Ôn tập nhanh
+While: lặp khi điều kiện còn đúng.
+
+For: lặp theo số lần xác định hoặc qua từng phần tử.
+
+break / continue để điều khiển luồng.
+
+css
+Copy code
+
+Bạn có muốn mình viết thêm **1–2 bài tập nhỏ** ở cuối (theo format markdown luôn) để sinh viên thực hành ngay trên wiki không?
+
+
+
+
+
+Ask ChatGPT
